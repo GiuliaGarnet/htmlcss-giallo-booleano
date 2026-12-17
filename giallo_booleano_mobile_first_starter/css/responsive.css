@@ -68,3 +68,15 @@ main {
 .quick-notes li {
     width: 100%;
 }
+
+.recipe-card {
+    display: flex;
+}
+
+.recipe-video {
+    width: 70%;
+}
+
+.quick-notes {
+    width: 30%;
+}
