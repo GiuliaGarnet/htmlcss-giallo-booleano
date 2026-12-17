@@ -1,47 +1,37 @@
 /* Tablet */
+@media screen and (min-width: 768px) {
+    #topbar {
+        justify-content: flex-start;
+    }
 
-@media screen and (min-width: 768px) #topbar {
-    justify-content: flex-start;
+    main {
+        padding: 40px;
+    }
 
-}
+    .recipe-origin {
+        display: inline;
+    }
 
-main {
-    padding: 40px;
-}
+    .recipe-name {
+        font-size: 2rem;
+    }
 
-.recipe-origin {
-    display: inline;
-}
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
 
-.recipe-name {
-    font-size: 2rem;
-}
-
-.quick-notes ul {
-    display: flex;
-    flex-wrap: wrap;
-}
-
-.quick-notes li {
-    width: calc(100% / 3);
-}
-}
-
-.btn {
-    padding: 18px 36px;
+    .quick-notes li {
+        width: calc(100% / 3);
+    }
 
     .social-networks .btn {
         flex-grow: 1;
     }
 
-}
-
-.ads {
-    display: block;
-}
-
-.ads {
-    display: block;
+    .ads {
+        display: block;
+    }
 
     .presentation img {
         float: left;
@@ -49,39 +39,42 @@ main {
     }
 }
 
-.presentation img {
-    float: left;
-    margin-right: 15px;
-}
-
-
 /* Desktop */
+@media screen and (min-width: 992px) {
+    .recipe-name {
+        font-size: 3rem;
+    }
 
-@media screen and (min-width: 992px) .recipe-name {
-    font-size: 3rem;
-}
+    .quick-notes ul {
+        display: block;
+    }
 
-.quick-notes ul {
-    display: block;
-}
+    .quick-notes li {
+        width: auto;
+    }
 
-.quick-notes li {
-    width: 100%;
-}
+    .recipe-card {
+        display: flex;
+    }
 
-.recipe-card {
-    display: flex;
-}
+    .recipe-video {
+        width: 70%;
+        height: auto;
+    }
 
-.recipe-video {
-    width: 70%;
-}
+    .recipe-info {
+        width: 30%;
+    }
 
-.quick-notes {
-    width: 30%;
-}
+    .social-networks .label {
+        display: inline;
+        font-size: 12px;
+    }
 
-.social-networks .label {
-    display: inline;
-    font-size: 12px;
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+    }
 }
