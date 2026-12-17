@@ -1,21 +1,27 @@
 /* Soluzione qui */
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 768px) #topbar {
+    justify-content: flex-start;
 
-    #topbar {
-        justify-content: flex-start;
+}
 
-    }
+main {
+    padding: 40px;
+}
 
-    main {
-        padding: 40px;
-    }
+.recipe-origin {
+    display: inline;
+}
 
-    .recipe-origin {
-        display: inline;
-    }
+.recipe-name {
+    font-size: 2rem;
+}
 
-    .recipe-name {
-        font-size: 2rem;
-    }
+.quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.quick-notes li {
+    width: calc(100% / 3);
 }
