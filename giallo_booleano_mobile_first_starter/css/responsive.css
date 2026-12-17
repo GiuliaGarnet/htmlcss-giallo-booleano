@@ -1,31 +1,30 @@
-/* tablet */
+/* Tablet */
 
-@media screen and (min-width: 768px) {
-    #topbar {
-        justify-content: flex-start;
+@media screen and (min-width: 768px) #topbar {
+    justify-content: flex-start;
 
-    }
+}
 
-    main {
-        padding: 40px;
-    }
+main {
+    padding: 40px;
+}
 
-    .recipe-origin {
-        display: inline;
-    }
+.recipe-origin {
+    display: inline;
+}
 
-    .recipe-name {
-        font-size: 2rem;
-    }
+.recipe-name {
+    font-size: 2rem;
+}
 
-    .quick-notes ul {
-        display: flex;
-        flex-wrap: wrap;
-    }
+.quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+}
 
-    .quick-notes li {
-        width: calc(100% / 3);
-    }
+.quick-notes li {
+    width: calc(100% / 3);
+}
 }
 
 .btn {
@@ -55,8 +54,17 @@
     margin-right: 15px;
 }
 
-/*desktop*/
 
-.recipe-name {
+/* Desktop */
+
+@media screen and (min-width: 992px) .recipe-name {
     font-size: 3rem;
+}
+
+.quick-notes ul {
+    display: block;
+}
+
+.quick-notes li {
+    width: 100%;
 }
