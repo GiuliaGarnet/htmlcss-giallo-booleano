@@ -1,39 +1,21 @@
 /* Soluzione qui */
-@media screen and {
-    min-width: 768px
-}
 
-#topbar {
-    justify-content: flex-start;
+@media screen and (min-width: 768px) {
 
-}
+    #topbar {
+        justify-content: flex-start;
 
-main {
-    padding: 40px;
-}
+    }
 
-/* Non so se sia necessario metterlo*/
-.nerko-one-regular {
-    font-family: "Nerko One", cursive;
-    font-weight: 400;
-    font-style: normal;
-}
+    main {
+        padding: 40px;
+    }
 
+    .recipe-origin {
+        display: inline;
+    }
 
-#topbar::after {
-    content: "Dolce tradizonale";
-    margin-left: 100px;
-    font-size: 25px;
-    font-weight: normal;
-    color: #6d1a1a;
-    font-weight: bold;
-    font-family: "Nerko One", cursive;
-}
-
-#logo {
-    font-size: 80px;
-    line-height: 80px;
-    position: relative;
-
-
+    .recipe-name {
+        font-size: 2rem;
+    }
 }
