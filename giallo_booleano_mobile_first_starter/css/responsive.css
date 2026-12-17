@@ -80,3 +80,8 @@ main {
 .quick-notes {
     width: 30%;
 }
+
+.social-networks .label {
+    display: inline;
+    font-size: 12px;
+}
