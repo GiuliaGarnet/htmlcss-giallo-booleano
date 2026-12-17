@@ -1,27 +1,34 @@
 /* Soluzione qui */
 
-@media screen and (min-width: 768px) #topbar {
-    justify-content: flex-start;
+@media screen and (min-width: 768px) {
+    #topbar {
+        justify-content: flex-start;
 
+    }
+
+    main {
+        padding: 40px;
+    }
+
+    .recipe-origin {
+        display: inline;
+    }
+
+    .recipe-name {
+        font-size: 2rem;
+    }
+
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .quick-notes li {
+        width: calc(100% / 3);
+    }
 }
 
-main {
-    padding: 40px;
-}
+.btn {
+    padding: 18px 36px;
 
-.recipe-origin {
-    display: inline;
-}
-
-.recipe-name {
-    font-size: 2rem;
-}
-
-.quick-notes ul {
-    display: flex;
-    flex-wrap: wrap;
-}
-
-.quick-notes li {
-    width: calc(100% / 3);
 }
