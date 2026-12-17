@@ -5,6 +5,7 @@
 
 #topbar {
     justify-content: flex-start;
+
 }
 
 main {
@@ -27,4 +28,12 @@ main {
     color: #6d1a1a;
     font-weight: bold;
     font-family: "Nerko One", cursive;
+}
+
+#logo {
+    font-size: 80px;
+    line-height: 80px;
+    position: relative;
+
+
 }
