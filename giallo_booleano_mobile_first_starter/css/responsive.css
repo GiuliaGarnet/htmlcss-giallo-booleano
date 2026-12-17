@@ -78,3 +78,15 @@
         text-align: left;
     }
 }
+
+/*Mobile large bonus*/
+
+@media screen and (min-width: 576px) {
+    .presenation img {
+        float: left;
+        margin-right: 15px;
+    }
+
+    .social-networks .btn {
+        flex-grow: 1;
+    }
